@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Age Calculator | Premium Experience</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <h1>AGE CALCULATOR</h1>
+        
+        <div class="input-group">
+            <div class="input-field">
+                <label for="day">Day</label>
+                <input type="number" id="day" placeholder="DD" min="1" max="31">
+                <p id="day-error" class="error-message"></p>
+            </div>
+            <div class="input-field">
+                <label for="month">Month</label>
+                <input type="number" id="month" placeholder="MM" min="1" max="12">
+                <p id="month-error" class="error-message"></p>
+            </div>
+            <div class="input-field">
+                <label for="year">Year</label>
+                <input type="number" id="year" placeholder="YYYY" min="1900">
+                <p id="year-error" class="error-message"></p>
+            </div>
+        </div>
+
+        <div class="btn-container">
+            <hr>
+            <button id="calculate-btn" aria-label="Calculate Age">
+                <svg viewBox="0 0 46 44" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M1 22.019C1 22.019 12.38 22.019 12.38 22.019L21.75 32.748L44.882 1L44.882 1" stroke="white" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </button>
+        </div>
+
+        <ul class="results">
+            <li><span id="result-years">--</span> <div class="label">years</div></li>
+            <li><span id="result-months">--</span> <div class="label">months</div></li>
+            <li><span id="result-days">--</span> <div class="label">days</div></li>
+        </ul>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
